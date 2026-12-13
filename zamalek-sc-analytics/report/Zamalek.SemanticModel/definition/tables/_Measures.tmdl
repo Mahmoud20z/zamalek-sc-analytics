@@ -1,0 +1,356 @@
+table '_Measures'
+	lineageTag: b02c4d81-ba22-5490-8d7e-7531b6e63589
+
+	column x
+		dataType: int64
+		isHidden
+		lineageTag: fd18c0b9-5fd8-51da-a79d-e01ee94617e8
+		summarizeBy: none
+		sourceColumn: [x]
+
+	measure Matches = COUNTROWS ( fact_matches )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: 3742c243-f53c-5798-ab69-1675b37da2d8
+
+	measure Wins = CALCULATE ( [Matches], fact_matches[result] = "W" )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: 9bbbfcc8-1fa0-51ed-b8ca-8eebd468dcfe
+
+	measure Draws = CALCULATE ( [Matches], fact_matches[result] = "D" )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: f137f396-6462-50eb-ab9f-5b521b05303a
+
+	measure Losses = CALCULATE ( [Matches], fact_matches[result] = "L" )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: 9a076c2c-37a1-5d1f-b9f3-6636ff569c08
+
+	measure 'Win %' = DIVIDE ( [Wins], [Matches] )
+		formatString: 0.0%
+		displayFolder: 1. Overview
+		lineageTag: cd4b5870-5922-52e6-a5f0-d64cc60d953e
+
+	measure 'Draw %' = DIVIDE ( [Draws], [Matches] )
+		formatString: 0.0%
+		displayFolder: 1. Overview
+		lineageTag: 36e7612f-c76e-5e78-8d6d-67f1cd6ffbd0
+
+	measure 'Loss %' = DIVIDE ( [Losses], [Matches] )
+		formatString: 0.0%
+		displayFolder: 1. Overview
+		lineageTag: 4d4d78c9-d0dc-5cf8-b059-6b98bd3f72f1
+
+	measure 'Goals For' = SUM ( fact_matches[goals_for] )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: ec47eae9-2c0b-5171-b7ba-84d82427b0f1
+
+	measure 'Goals Against' = SUM ( fact_matches[goals_against] )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: 8518153c-5988-57ca-a105-e1dabdac03e3
+
+	measure 'Goal Difference' = [Goals For] - [Goals Against]
+		formatString: +0;-0;0
+		displayFolder: 1. Overview
+		lineageTag: aa6de522-dd7b-5e49-84c1-5ffe253e5ae8
+
+	measure 'Goals per Match' = DIVIDE ( [Goals For], [Matches] )
+		formatString: 0.00
+		displayFolder: 1. Overview
+		lineageTag: 56a024be-16f8-52ca-b509-0474d5ef8003
+
+	measure 'Conceded per Match' = DIVIDE ( [Goals Against], [Matches] )
+		formatString: 0.00
+		displayFolder: 1. Overview
+		lineageTag: cc8c62ec-a2d0-5a30-bda3-94369a5dede0
+
+	measure 'Clean Sheets' = CALCULATE ( [Matches], fact_matches[goals_against] = 0 )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: dfc9112a-14fe-56b6-9424-23e3e95c78da
+
+	measure 'Clean Sheet %' = DIVIDE ( [Clean Sheets], [Matches] )
+		formatString: 0.0%
+		displayFolder: 1. Overview
+		lineageTag: 5ad5b185-6cdb-59a6-8d20-d66d0c9d504b
+
+	measure Shootouts = CALCULATE ( [Matches], NOT ISBLANK ( fact_matches[pens_for] ) )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: 92d9cdfb-c9be-514a-b33f-c1aac68c9f88
+
+	measure 'Shootouts Won' = CALCULATE ( [Matches], fact_matches[pens_for] > fact_matches[pens_against] )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: bef5adbf-eb9d-5bee-bdea-639db2a0420b
+
+	measure 'Shootout Win %' = DIVIDE ( [Shootouts Won], [Shootouts] )
+		formatString: 0.0%
+		displayFolder: 1. Overview
+		lineageTag: 1dfa13fb-eb5e-571e-82e2-8e9382141108
+
+	measure 'League Points' = SUM ( fact_matches[points] )
+		formatString: #,##0
+		displayFolder: 1. Overview
+		lineageTag: 9cdc9586-5888-541b-81f2-46e2bead764c
+
+	measure 'Points per Match' = DIVIDE ( [League Points], CALCULATE ( [Matches], fact_matches[competition_id] = 1 ) )
+		formatString: 0.00
+		displayFolder: 1. Overview
+		lineageTag: 4b23f779-c7ec-5709-9b39-e6310d6b8714
+
+	measure 'Goals For Change' =
+			VAR last = CALCULATE ( MAX ( dim_season[season_id] ), ALL ( dim_season ) )
+			VAR prior = CALCULATE ( MAX ( dim_season[season_id] ), ALL ( dim_season ), dim_season[season_id] < last )
+			VAR curval = CALCULATE ( [Goals For], ALL ( dim_season ), dim_season[season_id] = last )
+			VAR prevval = CALCULATE ( [Goals For], ALL ( dim_season ), dim_season[season_id] = prior )
+			RETURN curval - prevval
+		formatString: +0;-0;0
+		displayFolder: 2. Season trend
+		lineageTag: 89112b3e-59fc-521e-9d48-14c2aa7c22d2
+
+	measure 'Goals per Match Change' =
+			VAR curSeason =
+				IF (
+					HASONEVALUE ( dim_season[season_id] ),
+					VALUES ( dim_season[season_id] ),
+					CALCULATE ( MAX ( dim_season[season_id] ), ALLSELECTED ( dim_season ) )
+				)
+			VAR priorSeason =
+				CALCULATE (
+					MAX ( dim_season[season_id] ),
+					ALLSELECTED ( dim_season ),
+					dim_season[season_id] < curSeason
+				)
+			VAR curval = CALCULATE ( [Goals per Match], ALLSELECTED ( dim_season ), dim_season[season_id] = curSeason )
+			VAR prevval = CALCULATE ( [Goals per Match], ALLSELECTED ( dim_season ), dim_season[season_id] = priorSeason )
+			RETURN IF ( NOT ISBLANK ( prevval ), curval - prevval )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 2. Season trend
+		lineageTag: aad14606-a8f7-5831-b4b8-13ad78076a99
+
+	measure 'Win % Change' =
+			VAR last = CALCULATE ( MAX ( dim_season[season_id] ), ALL ( dim_season ) )
+			VAR prior = CALCULATE ( MAX ( dim_season[season_id] ), ALL ( dim_season ), dim_season[season_id] < last )
+			VAR curval = CALCULATE ( [Win %], ALL ( dim_season ), dim_season[season_id] = last )
+			VAR prevval = CALCULATE ( [Win %], ALL ( dim_season ), dim_season[season_id] = prior )
+			RETURN curval - prevval
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2. Season trend
+		lineageTag: d750c526-cd2c-5a80-b1d2-e8f6eca72e2e
+
+	measure 'Cumulative Points' = CALCULATE ( [League Points], FILTER ( ALL ( dim_season ), dim_season[season_id] <= MAX ( dim_season[season_id] ) ) )
+		formatString: #,##0
+		displayFolder: 2. Season trend
+		lineageTag: 7e05bd82-36bb-57fa-9042-009b7eee6e51
+
+	measure 'Matches in Competition' = COUNTROWS ( fact_team_season )
+		formatString: #,##0
+		displayFolder: 2. Season trend
+		lineageTag: 4e322a84-1bca-5270-a56a-c5e7bb12a20f
+
+	measure 'Goals MoM Change' =
+			VAR cur = MAX ( dim_date[date_key] )
+			VAR prevmonth = EOMONTH ( cur, -1 )
+			RETURN [Goals For] - CALCULATE ( [Goals For], ALL ( dim_date ), dim_date[date_key] = prevmonth )
+		formatString: +0;-0;0
+		displayFolder: 2. Season trend
+		lineageTag: 8b26b2c7-d274-5c1d-a7d3-ab61f6407021
+
+	measure 'Player Goals' = SUM ( fact_player_season[goals] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: f3d87562-f1c0-548f-abbb-0811d00f1ad4
+
+	measure 'Player Assists' = SUM ( fact_player_season[assists] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 139f623d-f9ac-5010-9f7f-7ae2729ff36d
+
+	measure 'Goal Contributions' = [Player Goals] + [Player Assists]
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 4803fbf5-0ad8-5673-b466-cbe24196b102
+
+	measure 'Player Appearances' = SUM ( fact_player_season[appearances] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 0e56e88c-1eeb-5b58-94e8-59bbe43d79c9
+
+	measure 'Player Minutes' = SUM ( fact_player_season[minutes] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: c671c29f-254c-5f65-ab28-a4b73357c221
+
+	measure 'Player Starts' = SUM ( fact_player_season[starts_derived] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 97e7620a-59d3-5aa5-8a1a-5deb92e02c9c
+
+	measure 'Goals per 90' = DIVIDE ( [Player Goals] * 90, [Player Minutes] )
+		formatString: 0.00
+		displayFolder: 3. Player performance
+		lineageTag: ae5e48f8-b179-5346-bf34-1ed53107336f
+
+	measure 'Assists per 90' = DIVIDE ( [Player Assists] * 90, [Player Minutes] )
+		formatString: 0.00
+		displayFolder: 3. Player performance
+		lineageTag: 5c455718-9a1f-5a24-88a3-2a9c038502e6
+
+	measure 'Minutes per Appearance' = DIVIDE ( [Player Minutes], [Player Appearances] )
+		formatString: 0.0
+		displayFolder: 3. Player performance
+		lineageTag: fbe6fcee-3dfb-57df-8a09-61bde4a47f47
+
+	measure 'Yellow Cards' = SUM ( fact_player_season[yellow_cards] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 8136de14-b568-599a-8e51-2badb48719f2
+
+	measure 'Red Cards' = SUM ( fact_player_season[red_cards] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 0e818a7a-fc0f-59a6-80b8-87b51f57fde2
+
+	measure 'Discipline Points' = [Yellow Cards] + [Red Cards] * 3
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 0d227460-12a8-5040-935a-34673da2d072
+
+	measure 'Players Used' = DISTINCTCOUNT ( fact_player_season[player_id] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 813e06b7-7e82-5d31-a347-343f8394d87b
+
+	measure 'Top Scorer' =
+			VAR t = TOPN ( 1, VALUES ( dim_player[player_name] ), [Player Goals], DESC )
+			RETURN CONCATENATEX ( t, dim_player[player_name] )
+		displayFolder: 3. Player performance
+		lineageTag: a91910e8-bafb-5166-90d2-ab969a57ea17
+
+	measure 'Top Scorer Goals' = MAXX ( VALUES ( dim_player[player_id] ), [Player Goals] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 4c59ab29-e75e-5426-8772-78e4d5520b64
+
+	measure 'Advanced Player-Seasons' = CALCULATE ( COUNTROWS ( fact_player_season ), NOT ISBLANK ( fact_player_season[key_passes] ) )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: 70547f73-1e2d-595b-b74c-52863427de0f
+
+	measure 'Advanced Coverage' =
+			VAR covered = [Advanced Player-Seasons]
+			RETURN IF ( covered = 0, "No data", FORMAT ( covered, "#,##0" ) )
+		displayFolder: 4. Advanced stats
+		lineageTag: 3fa0e95d-08f8-5ab6-ba6c-0dfc8ee85b16
+
+	measure 'Key Passes' = SUM ( fact_player_season[key_passes] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: 975af4dc-f40d-51af-b950-9f4f8cc1f557
+
+	measure 'Big Chances Created' = SUM ( fact_player_season[big_chances_created] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: c79e1805-2b0f-503b-92c7-3b0439021aa3
+
+	measure Tackles = SUM ( fact_player_season[tackles] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: ec060407-60a3-59ab-a242-1cea0774b505
+
+	measure Interceptions = SUM ( fact_player_season[interceptions] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: 8e9ea869-5099-5aa1-a9fc-6ca802743279
+
+	measure 'Duels Won' = SUM ( fact_player_season[duels_won] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: 13c5a706-f8e4-562f-ad74-172ee4357708
+
+	measure Clearances = SUM ( fact_player_season[clearances] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: ae5962ae-d3d8-598d-b8b5-1ff1554fb4dd
+
+	measure Blocks = SUM ( fact_player_season[blocks] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: 35dcde25-1a57-5bbe-8502-ffc68eb25862
+
+	measure 'Dribbles Completed' = SUM ( fact_player_season[dribbles_successful] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: e9082c56-44be-5110-a90c-c0b447fbc6a5
+
+	measure Offsides = SUM ( fact_player_season[offsides] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: c1084aeb-9a42-54b0-96a7-acee0c310e2b
+
+	measure 'Keeper Clean Sheets' = SUM ( fact_player_season[clean_sheets] )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: 0a913fd6-8988-53ee-a76e-f6ac9f198325
+
+	measure 'Advanced Minutes' = CALCULATE ( SUM ( fact_player_season[minutes] ), NOT ISBLANK ( fact_player_season[key_passes] ) )
+		formatString: #,##0
+		displayFolder: 4. Advanced stats
+		lineageTag: ab36c2cb-5cfe-53c1-9cf4-5d7e513b4818
+
+	measure 'Tackles per 90' = DIVIDE ( [Tackles] * 90, [Advanced Minutes] )
+		formatString: 0.00
+		displayFolder: 4. Advanced stats
+		lineageTag: cbd263d0-c216-55c9-81a0-3b97eb58b4b3
+
+	measure 'Interceptions per 90' = DIVIDE ( [Interceptions] * 90, [Advanced Minutes] )
+		formatString: 0.00
+		displayFolder: 4. Advanced stats
+		lineageTag: c681cb67-877c-55aa-902c-6d03e4c45b2e
+
+	measure 'Key Passes per 90' = DIVIDE ( [Key Passes] * 90, [Advanced Minutes] )
+		formatString: 0.00
+		displayFolder: 4. Advanced stats
+		lineageTag: 5b98c65f-5557-5a94-a1e4-f53c34a2d328
+
+	measure 'Duels Won per 90' = DIVIDE ( [Duels Won] * 90, [Advanced Minutes] )
+		formatString: 0.00
+		displayFolder: 4. Advanced stats
+		lineageTag: d8e31489-152e-5811-8960-323faa176cb8
+
+	measure 'Big Chances per 90' = DIVIDE ( [Big Chances Created] * 90, [Advanced Minutes] )
+		formatString: 0.00
+		displayFolder: 4. Advanced stats
+		lineageTag: 93d93863-6375-516c-a9f7-eb4773625e36
+
+	measure 'Selected Metric' = SWITCH ( SELECTEDVALUE ( 'Metric Switch'[Metric] ), "Goals", [Player Goals], "Assists", [Player Assists], "Minutes", [Player Minutes], [Player Goals] )
+		formatString: #,##0
+		displayFolder: 3. Player performance
+		lineageTag: 2c9b7ced-9f74-4316-b706-6e02fdedd937
+
+	measure 'Profile Player' = SELECTEDVALUE ( dim_player[player_name], "Select a player" )
+		displayFolder: 6. Player profile
+		lineageTag: 423cf7e3-d51f-4a6e-a225-5413df26d35f
+
+	measure 'Profile Position' = SELECTEDVALUE ( dim_player[position], "-" )
+		displayFolder: 6. Player profile
+		lineageTag: 13cb95f9-e708-493a-9852-860f00753f27
+
+	measure 'Profile Nationality' = SELECTEDVALUE ( dim_player[nationality], "-" )
+		displayFolder: 6. Player profile
+		lineageTag: eed14e45-e5d9-459a-b91b-8e8205116c4f
+
+	measure 'Top Contributor' =
+			VAR t = TOPN ( 1, VALUES ( dim_player[player_name] ), [Goal Contributions], DESC )
+			RETURN CONCATENATEX ( t, dim_player[player_name] )
+		displayFolder: 3. Player performance
+		lineageTag: a1ff2f99-b87c-4efe-8db0-347bce166a9d
+
+	partition '_Measures' = calculated
+		mode: import
+		source = ROW("x", 0)

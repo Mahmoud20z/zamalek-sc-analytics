@@ -1,0 +1,19 @@
+model Zamalek
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["dim_date","dim_season","dim_competition","dim_player","dim_player_photo","Metric Switch","fact_matches","fact_player_season","fact_team_season"]
+
+ref table dim_date
+ref table dim_season
+ref table dim_competition
+ref table dim_player
+ref table dim_player_photo
+ref table 'Metric Switch'
+ref table fact_matches
+ref table fact_player_season
+ref table fact_team_season
+ref table '_Measures'

@@ -1,0 +1,12 @@
+source_id,source,url,what_it_verified
+S1,Transfermarkt club schedule (per season),https://www.transfermarkt.com/zamalek-sc/spielplan/verein/664/saison_id/2025,"Match-level fixture list, dates, venues, scores, competition sections (repeated for saison_id 2020-2025)"
+S2,Transfermarkt squad stats by competition,https://www.transfermarkt.com/zamalek-sc/leistungsdaten/verein/664/plus/1?reldata=EGY1%262025,"Player appearances, goals, assists, cards, minutes per competition-season (reldata codes EGY1, EGCP, EGYP, ESCU, EGLC, ACL, CAFC, CAFS)"
+S3,Wikipedia Zamalek SC season articles,https://en.wikipedia.org/wiki/2025%E2%80%9326_Zamalek_SC_season,Per-competition overall record (Pld/W/D/L/GF/GA) cross-check; league tables; goalscorers (one article per season 2020-21 to 2025-26)
+S4,RSSSF Egypt season pages,https://www.rsssf.org/tablese/egy2025.html,"Independent match-by-match check of league, Egypt Cup, League Cup and Super Cup; regulation scores and shootout scores for penalty matches (egy2021-egy2026)"
+S5,Wikipedia 2024 CAF Super Cup,https://en.wikipedia.org/wiki/2024_CAF_Super_Cup,Al Ahly 1-1 Zamalek; Zamalek won 4-3 on penalties (27 Sep 2024)
+S6,CAF Online - Confed Cup final report,https://www.cafonline.com/caf-confederation-cup/news/usm-alger-crowned-totalenergies-caf-confederation-cup-champions-after-epic-penalty-victory-over-zamalek/,"2025-26 final second leg: Zamalek 1-0 USM Alger, 1-1 agg, USM Alger won 8-7 on penalties"
+S7,Reuters - USM Alger beat Zamalek on penalties,https://www.reuters.com/sports/soccer/usm-alger-beat-zamalek-penalties-win-african-confederation-cup-2026-05-16/,Independent confirmation of the 2025-26 Confed Cup final result and first-leg 1-0
+S8,Wikipedia 2025 Egyptian Super Cup,https://en.wikipedia.org/wiki/2025_Egyptian_Super_Cup,"SF Zamalek 0-0 Pyramids (5-4 pens), final Al Ahly 2-0 Zamalek (Nov 2025)"
+S9,Wikipedia 2025-26 CAF Confederation Cup,https://en.wikipedia.org/wiki/2025%E2%80%9326_CAF_Confederation_Cup,Group D table and knockout results for Zamalek's 2025-26 campaign
+S10,Wikipedia 2023-24 CAF Confederation Cup knockout stage,https://en.wikipedia.org/wiki/2023%E2%80%9324_CAF_Confederation_Cup_knockout_stage,"Quarter-final and semi-final scores (Modern Future, Dreams FC)"
+S11,Wikipedia Egyptian League Cup,https://en.wikipedia.org/wiki/Egyptian_League_Cup,Competition identity and finals history; 2022 edition was the first (played as EFA Cup)

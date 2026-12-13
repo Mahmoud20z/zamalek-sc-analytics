@@ -1,0 +1,294 @@
+match_id,date_key,season_id,competition_id,stage,venue,opponent,goals_for,goals_against,result,points,decided_by,pens_for,pens_against,match_type
+M001,2020-12-12,2020-21,1,1,A,El Mokawloon,2,0,W,3,regulation,,,played
+M002,2020-12-17,2020-21,1,2,H,Pyramids FC,1,1,D,1,regulation,,,played
+M003,2020-12-28,2020-21,1,3,A,Smouha,2,0,W,3,regulation,,,played
+M004,2021-01-02,2020-21,1,5,A,Enppi SC,2,1,W,3,regulation,,,played
+M005,2021-01-09,2020-21,1,6,H,Talaea El Gaish,3,0,W,3,regulation,,,played
+M006,2021-01-12,2020-21,1,7,A,El Masry,1,0,W,3,regulation,,,played
+M007,2021-01-19,2020-21,1,8,H,El Gouna,1,0,W,3,regulation,,,played
+M008,2021-01-23,2020-21,1,9,A,Aswan SC,0,0,D,1,regulation,,,played
+M009,2021-01-28,2020-21,1,10,H,El Makasa,4,1,W,3,regulation,,,played
+M010,2021-02-02,2020-21,1,11,A,El Mahalla,1,2,L,0,regulation,,,played
+M011,2021-02-07,2020-21,1,12,H,Ittihad Alex,2,0,W,3,regulation,,,played
+M012,2021-02-12,2020-21,5,Group D,H,MC Algiers,0,0,D,,regulation,,,played
+M013,2021-02-17,2020-21,1,13,H,Ismaily,2,1,W,3,regulation,,,played
+M014,2021-02-23,2020-21,5,Group D,A,Teungueth FC,0,0,D,,regulation,,,played
+M015,2021-03-01,2020-21,1,14,A,Wadi Degla,0,0,D,1,regulation,,,played
+M016,2021-03-06,2020-21,5,Group D,A,Esperance,1,3,L,,regulation,,,played
+M017,2021-03-11,2020-21,1,15,H,Cleopatra FC,2,0,W,3,regulation,,,played
+M018,2021-03-16,2020-21,5,Group D,H,Esperance,0,1,L,,regulation,,,played
+M019,2021-04-03,2020-21,5,Group D,A,MC Algiers,2,0,W,,regulation,,,played
+M020,2021-04-10,2020-21,5,Group D,H,Teungueth FC,4,1,W,,regulation,,,played
+M021,2021-04-14,2020-21,2,First Round,H,Harras Hodoud,3,1,W,,regulation,,,played
+M022,2021-04-18,2020-21,1,4,H,Al Ahly,1,2,L,0,regulation,,,played
+M023,2021-04-22,2020-21,1,16,A,Entag El Harby,2,0,W,3,regulation,,,played
+M024,2021-04-26,2020-21,1,17,H,Bank El Ahly,4,1,W,3,regulation,,,played
+M025,2021-04-29,2020-21,1,18,H,El Mokawloon,2,2,D,1,regulation,,,played
+M026,2021-05-02,2020-21,1,19,H,Pyramids FC,1,1,D,1,regulation,,,played
+M027,2021-05-06,2020-21,1,20,H,Smouha,2,1,W,3,regulation,,,played
+M028,2021-05-10,2020-21,1,21,A,Al Ahly,1,1,D,1,regulation,,,played
+M029,2021-05-14,2020-21,1,22,H,Enppi SC,3,1,W,3,regulation,,,played
+M030,2021-05-20,2020-21,1,23,H,Talaea El Gaish,2,1,W,3,regulation,,,played
+M031,2021-05-24,2020-21,1,24,H,El Masry,3,2,W,3,regulation,,,played
+M032,2021-05-27,2020-21,2,Round of 16,H,Ismaily,1,0,W,,regulation,,,played
+M033,2021-05-30,2020-21,1,25,A,El Gouna,0,0,D,1,regulation,,,played
+M034,2021-06-17,2020-21,1,26,H,Aswan SC,3,0,W,3,regulation,,,played
+M035,2021-06-22,2020-21,2,Quarter-Finals,H,El Makasa,2,0,W,,regulation,,,played
+M036,2021-06-28,2020-21,1,27,A,El Makasa,1,0,W,3,regulation,,,played
+M037,2021-08-07,2020-21,1,28,H,El Mahalla,3,0,W,3,regulation,,,played
+M038,2021-08-10,2020-21,1,29,A,Ittihad Alex,2,1,W,3,regulation,,,played
+M039,2021-08-14,2020-21,1,30,A,Ismaily,2,0,W,3,regulation,,,played
+M040,2021-08-17,2020-21,1,31,H,Wadi Degla,1,0,W,3,regulation,,,played
+M041,2021-08-20,2020-21,1,32,A,Cleopatra FC,2,1,W,3,regulation,,,played
+M042,2021-08-24,2020-21,1,33,H,Entag El Harby,2,0,W,3,regulation,,,played
+M043,2021-08-27,2020-21,1,34,A,Bank El Ahly,1,1,D,1,regulation,,,played
+M044,2021-10-16,2021-22,5,Second Round 1st leg,A,Tusker FC,1,0,W,,regulation,,,played
+M045,2021-10-22,2021-22,5,Second Round 2nd leg,H,Tusker FC,4,0,W,,regulation,,,played
+M046,2021-10-26,2021-22,1,1,H,Enppi SC,2,0,W,3,regulation,,,played
+M047,2021-10-31,2021-22,1,2,A,Talaea El Gaish,2,0,W,3,regulation,,,played
+M048,2021-11-05,2021-22,1,3,H,Al Ahly,3,5,L,0,regulation,,,played
+M049,2021-11-19,2021-22,1,4,A,Ismaily,2,0,W,3,regulation,,,played
+M050,2021-11-22,2021-22,1,5,H,Bank El Ahly,1,1,D,1,regulation,,,played
+M051,2021-11-25,2021-22,1,6,A,Cleopatra FC,1,0,W,3,regulation,,,played
+M052,2021-12-21,2021-22,1,7,A,El Mokawloon,2,1,W,3,regulation,,,played
+M053,2021-12-25,2021-22,1,8,H,El Mahalla,4,0,W,3,regulation,,,played
+M054,2022-01-14,2021-22,4,Group C,H,Enppi SC,0,0,D,,regulation,,,played
+M055,2022-01-18,2021-22,4,Group C,A,Pharco FC,0,2,L,,regulation,,,played
+M056,2022-01-22,2021-22,4,Group C,H,El Mahalla,0,3,L,,regulation,,,played
+M057,2022-01-28,2021-22,4,Group C,A,Cleopatra FC,3,1,W,,regulation,,,played
+M058,2022-02-01,2021-22,4,Group C,H,Talaea El Gaish,0,1,L,,regulation,,,played
+M059,2022-02-12,2021-22,5,Group D,H,Petro Luanda,2,2,D,,regulation,,,played
+M060,2022-02-15,2021-22,1,9,A,Smouha,0,2,L,0,regulation,,,played
+M061,2022-02-19,2021-22,5,Group D,A,Sagrada,0,0,D,,regulation,,,played
+M062,2022-02-26,2021-22,5,Group D,A,Wydad AC,1,3,L,,regulation,,,played
+M063,2022-03-02,2021-22,1,10,H,Future FC,3,2,W,3,regulation,,,played
+M064,2022-03-07,2021-22,1,12,H,El Gouna,2,1,W,3,regulation,,,played
+M065,2022-03-11,2021-22,5,Group D,H,Wydad AC,0,1,L,,regulation,,,played
+M066,2022-03-19,2021-22,5,Group D,A,Petro Luanda,0,0,D,,regulation,,,played
+M067,2022-04-01,2021-22,5,Group D,H,Sagrada,0,0,D,,regulation,,,played
+M068,2022-04-06,2021-22,1,11,A,Pyramids FC,3,2,W,3,regulation,,,played
+M069,2022-04-09,2021-22,1,13,A,El Makasa,1,0,W,3,regulation,,,played
+M070,2022-04-12,2021-22,1,14,H,Pharco FC,0,0,D,1,regulation,,,played
+M071,2022-04-19,2021-22,1,15,A,Ittihad Alex,2,0,W,3,regulation,,,played
+M072,2022-04-28,2021-22,1,16,H,El Masry,2,1,W,3,regulation,,,played
+M073,2022-05-01,2021-22,1,17,A,Eastern Company,2,1,W,3,regulation,,,played
+M074,2022-05-10,2021-22,1,18,H,Enppi SC,0,2,L,0,regulation,,,played
+M075,2022-05-17,2021-22,1,19,H,Talaea El Gaish,0,1,L,0,regulation,,,played
+M076,2022-05-23,2020-21,2,Semi-Finals,H,Aswan SC,2,1,W,,regulation,,,played
+M077,2022-05-28,2021-22,1,21,H,Ismaily,2,1,W,3,regulation,,,played
+M078,2022-06-13,2021-22,2,First Round,H,El Dakhlia,2,1,W,,extra_time,,,played
+M079,2022-06-19,2021-22,1,20,A,Al Ahly,2,2,D,1,regulation,,,played
+M080,2022-06-22,2021-22,1,22,A,Bank El Ahly,2,1,W,3,regulation,,,played
+M081,2022-06-28,2021-22,1,23,H,Cleopatra FC,3,2,W,3,regulation,,,played
+M082,2022-07-12,2021-22,1,24,H,El Mokawloon,1,0,W,3,regulation,,,played
+M083,2022-07-16,2021-22,1,25,A,El Mahalla,2,0,W,3,regulation,,,played
+M084,2022-07-21,2020-21,2,Final,A,Al Ahly,2,1,W,,regulation,,,played
+M085,2022-07-24,2021-22,1,26,H,Smouha,2,0,W,3,regulation,,,played
+M086,2022-07-28,2021-22,1,27,A,Future FC,1,0,W,3,regulation,,,played
+M087,2022-08-01,2021-22,1,28,H,Pyramids FC,3,0,W,3,regulation,,,played
+M088,2022-08-05,2021-22,1,29,A,El Gouna,4,1,W,3,regulation,,,played
+M089,2022-08-09,2021-22,1,30,H,El Makasa,5,0,W,3,regulation,,,played
+M090,2022-08-15,2021-22,2,Round of 16,H,Ismaily,1,0,W,,regulation,,,played
+M091,2022-08-19,2021-22,1,31,A,Pharco FC,1,0,W,3,regulation,,,played
+M092,2022-08-23,2021-22,1,32,H,Ittihad Alex,1,1,D,1,regulation,,,played
+M093,2022-08-26,2021-22,1,33,A,El Masry,0,0,D,1,regulation,,,played
+M094,2022-08-30,2021-22,1,34,H,Eastern Company,1,2,L,0,regulation,,,played
+M095,2022-09-18,2022-23,5,First Round 1st leg,A,Elect-Sport FC,2,0,W,,regulation,,,played
+M096,2022-09-25,2022-23,5,First Round 2nd leg,H,Elect-Sport FC,2,0,W,,regulation,,,played
+M097,2022-10-09,2022-23,5,Second Round 1st leg,A,Flambeau CFC,1,0,W,,regulation,,,played
+M098,2022-10-14,2022-23,5,Second Round 2nd leg,H,Flambeau CFC,5,1,W,,regulation,,,played
+M099,2022-10-19,2022-23,1,1,H,Smouha,2,0,W,3,regulation,,,played
+M100,2022-10-23,2022-23,1,2,A,Cleopatra FC,2,0,W,3,regulation,,,played
+M101,2022-10-28,2021-22,3,Final,H,Al Ahly,0,2,L,,regulation,,,played
+M102,2022-11-02,2022-23,1,4,A,Enppi SC,1,1,D,1,regulation,,,played
+M103,2022-11-26,2021-22,2,Quarter-Finals,H,El Masry,1,0,W,,regulation,,,played
+M104,2022-12-01,2022-23,1,5,H,El Masry,2,2,D,1,regulation,,,played
+M105,2022-12-07,2022-23,1,6,A,Talaea El Gaish,4,0,W,3,regulation,,,played
+M106,2022-12-11,2022-23,1,3,H,Pyramids FC,1,0,W,3,regulation,,,played
+M107,2022-12-16,2022-23,1,7,A,Bank El Ahly,1,0,W,3,regulation,,,played
+M108,2022-12-20,2022-23,1,8,H,Harras Hodoud,4,0,W,3,regulation,,,played
+M109,2022-12-25,2022-23,1,9,A,El Mokawloon,0,0,D,1,regulation,,,played
+M110,2022-12-29,2022-23,1,10,H,Ismaily,3,1,W,3,regulation,,,played
+M111,2023-01-02,2022-23,1,11,A,Aswan SC,1,2,L,0,regulation,,,played
+M112,2023-01-05,2022-23,1,12,H,El Dakhlia,1,1,D,1,regulation,,,played
+M113,2023-01-11,2022-23,1,13,A,Ittihad Alex,0,0,D,1,regulation,,,played
+M114,2023-01-16,2021-22,2,Semi-Finals,H,Pyramids FC,1,1,D,,penalties,3,4,played
+M115,2023-01-21,2022-23,1,14,H,Al Ahly,0,3,L,0,regulation,,,played
+M116,2023-01-24,2022-23,1,15,A,El Mahalla,1,2,L,0,regulation,,,played
+M117,2023-01-29,2022-23,1,16,H,Modern Future,2,1,W,3,regulation,,,played
+M118,2023-02-06,2022-23,1,17,A,Pharco FC,0,3,L,0,regulation,,,played
+M119,2023-02-10,2022-23,5,Group D,H,CR Belouizdad,0,1,L,,regulation,,,played
+M120,2023-02-13,2022-23,1,18,A,Smouha,3,1,W,3,regulation,,,played
+M121,2023-02-17,2022-23,5,Group D,A,Al-Merrikh SC,0,0,D,,regulation,,,played
+M122,2023-02-25,2022-23,5,Group D,A,Esperance,0,2,L,,regulation,,,played
+M123,2023-03-03,2022-23,1,20,A,Pyramids FC,0,0,D,1,regulation,,,played
+M124,2023-03-07,2022-23,5,Group D,H,Esperance,3,1,W,,regulation,,,played
+M125,2023-03-12,2022-23,1,21,H,Enppi SC,0,2,L,0,regulation,,,played
+M126,2023-03-17,2022-23,5,Group D,A,CR Belouizdad,0,2,L,,regulation,,,played
+M127,2023-03-26,2022-23,4,Round of 16,H,Bank El Ahly,0,3,L,,regulation,,,played
+M128,2023-03-31,2022-23,5,Group D,H,Al-Merrikh SC,4,3,W,,regulation,,,played
+M129,2023-04-04,2022-23,1,22,A,El Masry,2,3,L,0,regulation,,,played
+M130,2023-04-09,2022-23,1,24,H,Bank El Ahly,1,0,W,3,regulation,,,played
+M131,2023-04-13,2022-23,1,25,A,Harras Hodoud,3,0,W,3,regulation,,,played
+M132,2023-04-17,2022-23,1,26,H,El Mokawloon,2,2,D,1,regulation,,,played
+M133,2023-04-26,2022-23,1,19,H,Cleopatra FC,1,0,W,3,regulation,,,played
+M134,2023-05-09,2022-23,2,First Round,H,Proxy FC,3,2,W,,extra_time,,,played
+M135,2023-05-13,2022-23,1,27,A,Ismaily,1,2,L,0,regulation,,,played
+M136,2023-05-18,2022-23,1,28,H,Aswan SC,1,0,W,3,regulation,,,played
+M137,2023-05-22,2022-23,1,29,A,El Dakhlia,1,1,D,1,regulation,,,played
+M138,2023-05-30,2022-23,1,23,H,Talaea El Gaish,2,0,W,3,regulation,,,played
+M139,2023-06-05,2022-23,1,30,H,Ittihad Alex,2,1,W,3,regulation,,,played
+M140,2023-06-23,2022-23,2,Round of 16,H,Pharco FC,3,1,W,,regulation,,,played
+M141,2023-06-27,2022-23,1,32,H,El Mahalla,2,0,W,3,regulation,,,played
+M142,2023-07-04,2022-23,2,Quarter-Finals,H,El Mokawloon,6,1,W,,regulation,,,played
+M143,2023-07-08,2022-23,1,33,A,Modern Future,3,2,W,3,regulation,,,played
+M144,2023-07-13,2022-23,1,31,A,Al Ahly,1,4,L,0,regulation,,,played
+M145,2023-07-16,2022-23,1,34,H,Pharco FC,2,2,D,1,regulation,,,played
+M146,2023-09-16,2023-24,6,Second Round 1st leg,A,AS Arta/Solar7,0,2,L,,regulation,,,played
+M147,2023-09-21,2023-24,1,1,A,Pyramids FC,2,2,D,1,regulation,,,played
+M148,2023-09-25,2023-24,1,2,H,El Mokawloon,1,1,D,1,regulation,,,played
+M149,2023-09-30,2023-24,6,Second Round 2nd leg,H,AS Arta/Solar7,4,1,W,,regulation,,,played
+M150,2023-10-07,2023-24,1,3,A,Bank El Ahly,2,1,W,3,regulation,,,played
+M151,2023-10-21,2023-24,1,4,H,Smouha,5,1,W,3,regulation,,,played
+M152,2023-10-27,2023-24,1,5,A,Enppi SC,1,2,L,0,regulation,,,played
+M153,2023-11-03,2023-24,1,6,H,Zed FC,1,2,L,0,regulation,,,played
+M154,2023-11-08,2022-23,2,Semi-Finals,H,Pyramids FC,3,3,D,,penalties,4,3,played
+M155,2023-11-26,2023-24,6,Group B,H,Abu Salim,1,0,W,,regulation,,,played
+M156,2023-11-29,2023-24,1,7,A,Modern Future,2,0,W,3,regulation,,,played
+M157,2023-12-03,2023-24,6,Group B,A,SOAR,4,0,W,,regulation,,,played
+M158,2023-12-09,2023-24,6,Group B,H,Sagrada,1,0,W,,regulation,,,played
+M159,2023-12-14,2023-24,1,9,A,El Masry,0,1,L,0,regulation,,,played
+M160,2023-12-20,2023-24,6,Group B,A,Sagrada,0,0,D,,regulation,,,played
+M161,2024-02-19,2023-24,1,13,A,Ismaily,0,0,D,1,regulation,,,played
+M162,2024-02-25,2023-24,6,Group B,A,Abu Salim,2,1,W,,regulation,,,played
+M163,2024-02-29,2023-24,1,14,H,El Dakhlia,1,0,W,3,regulation,,,played
+M164,2024-03-08,2022-23,2,Final,H,Al Ahly,0,2,L,,regulation,,,played
+M165,2024-03-12,2023-24,1,15,A,El Gouna,2,3,L,0,regulation,,,played
+M166,2024-03-31,2023-24,6,Quarter-Finals 1st Leg,A,Modern Future,2,1,W,,regulation,,,played
+M167,2024-04-07,2023-24,6,Quarter-Finals 2nd Leg,H,Modern Future,1,1,D,,regulation,,,played
+M168,2024-04-11,2023-24,1,8,H,Ittihad Alex,3,0,W,3,regulation,,,played
+M169,2024-04-15,2023-24,1,10,H,Al Ahly,2,1,W,3,regulation,,,played
+M170,2024-04-21,2023-24,6,Semi-Finals 1st Leg,H,Dreams FC,0,0,D,,regulation,,,played
+M171,2024-04-28,2023-24,6,Semi-Finals 2nd Leg,A,Dreams FC,3,0,W,,regulation,,,played
+M172,2024-05-02,2023-24,1,20,H,Bank El Ahly,1,0,W,3,regulation,,,played
+M173,2024-05-05,2023-24,1,21,A,Smouha,0,1,L,0,regulation,,,played
+M174,2024-05-12,2023-24,6,Final 1st Leg,A,RS Berkane,1,2,L,,regulation,,,played
+M175,2024-05-19,2023-24,6,Final 2nd Leg,H,RS Berkane,1,0,W,,regulation,,,played
+M176,2024-05-23,2023-24,1,24,H,Modern Future,1,1,D,1,regulation,,,played
+M177,2024-05-27,2023-24,1,25,A,Ittihad Alex,2,0,W,3,regulation,,,played
+M178,2024-06-14,2023-24,1,11,A,Cleopatra FC,2,1,W,3,regulation,,,played
+M179,2024-06-17,2023-24,1,26,H,El Masry,1,2,L,0,regulation,,,played
+M180,2024-06-21,2023-24,1,12,H,Pharco FC,2,0,W,3,regulation,,,played
+M181,2024-06-25,2023-24,1,27,A,Al Ahly,0,2,L,0,regulation,,,awarded
+M182,2024-06-29,2023-24,1,28,H,Cleopatra FC,4,2,W,3,regulation,,,played
+M183,2024-07-03,2023-24,1,29,A,Pharco FC,1,1,D,1,regulation,,,played
+M184,2024-07-07,2023-24,1,30,H,Ismaily,2,1,W,3,regulation,,,played
+M185,2024-07-11,2023-24,1,16,A,Talaea El Gaish,2,1,W,3,regulation,,,played
+M186,2024-07-15,2023-24,1,17,H,Baladiya,0,0,D,1,regulation,,,played
+M187,2024-07-18,2023-24,2,First Round,H,Proxy FC,5,2,W,,regulation,,,played
+M188,2024-07-21,2023-24,1,31,A,El Dakhlia,2,1,W,3,regulation,,,played
+M189,2024-07-26,2023-24,1,18,H,Pyramids FC,1,1,D,1,regulation,,,played
+M190,2024-07-29,2023-24,1,19,A,El Mokawloon,1,2,L,0,regulation,,,played
+M191,2024-08-02,2023-24,1,32,H,El Gouna,1,0,W,3,regulation,,,played
+M192,2024-08-05,2023-24,1,22,H,Enppi SC,4,2,W,3,regulation,,,played
+M193,2024-08-08,2023-24,1,23,A,Zed FC,1,0,W,3,regulation,,,played
+M194,2024-08-14,2023-24,1,33,H,Talaea El Gaish,1,3,L,0,regulation,,,played
+M195,2024-08-17,2023-24,1,34,A,Baladiya,2,2,D,1,regulation,,,played
+M196,2024-08-21,2023-24,2,Round of 16,H,Talaea El Gaish,1,1,D,,penalties,3,5,played
+M197,2024-09-14,2024-25,6,Second Round 1st leg,A,Kenya Police,1,0,W,,regulation,,,played
+M198,2024-09-20,2024-25,6,Second Round 2nd leg,H,Kenya Police,2,1,W,,regulation,,,played
+M199,2024-09-27,2024-25,7,Final,A,Al Ahly,1,1,D,,penalties,4,3,played
+M200,2024-10-20,2024-25,3,Semi-Finals,H,Pyramids FC,1,1,D,,penalties,5,4,played
+M201,2024-10-24,2024-25,3,Final,A,Al Ahly,0,0,D,,penalties,6,7,played
+M202,2024-11-01,2024-25,1,1,H,Bank El Ahly,3,2,W,3,regulation,,,played
+M203,2024-11-08,2024-25,1,2,A,Smouha,2,0,W,3,regulation,,,played
+M204,2024-11-23,2024-25,1,3,H,El Masry,0,1,L,0,regulation,,,played
+M205,2024-11-27,2024-25,6,Group D,H,Black Bulls,2,0,W,,regulation,,,played
+M206,2024-12-02,2024-25,1,4,A,El Mahalla,4,0,W,3,regulation,,,played
+M207,2024-12-08,2024-25,6,Group D,A,Enyimba Aba,2,2,D,,regulation,,,played
+M208,2024-12-15,2024-25,6,Group D,H,El Masry,1,0,W,,regulation,,,played
+M209,2024-12-19,2024-25,1,5,H,Cleopatra FC,1,1,D,1,regulation,,,played
+M210,2024-12-24,2024-25,1,6,A,Talaea El Gaish,2,2,D,1,regulation,,,played
+M211,2024-12-29,2024-25,1,7,H,Ittihad Alex,2,0,W,3,regulation,,,played
+M212,2025-01-05,2024-25,6,Group D,A,El Masry,0,0,D,,regulation,,,played
+M213,2025-01-09,2024-25,2,First Round,H,A. Abo Qir,2,0,W,,regulation,,,played
+M214,2025-01-12,2024-25,6,Group D,A,Black Bulls,3,1,W,,regulation,,,played
+M215,2025-01-16,2024-25,1,8,H,Harras Hodoud,3,2,W,3,regulation,,,played
+M216,2025-01-19,2024-25,6,Group D,H,Enyimba Aba,3,1,W,,regulation,,,played
+M217,2025-01-23,2024-25,1,9,A,Modern Sport,0,1,L,0,regulation,,,played
+M218,2025-01-27,2024-25,1,10,H,El Gouna,4,1,W,3,regulation,,,played
+M219,2025-01-31,2024-25,1,11,A,Pyramids FC,0,3,L,0,regulation,,,played
+M220,2025-02-07,2024-25,1,12,H,Ismaily,2,0,W,3,regulation,,,played
+M221,2025-02-11,2024-25,1,13,A,Pharco FC,1,0,W,3,regulation,,,played
+M222,2025-02-16,2024-25,1,14,H,Petrojet,1,1,D,1,regulation,,,played
+M223,2025-02-22,2024-25,1,15,A,Al Ahly,1,1,D,1,regulation,,,played
+M224,2025-02-27,2024-25,1,16,H,Zed FC,1,1,D,1,regulation,,,played
+M225,2025-03-04,2024-25,1,17,A,Enppi SC,3,0,W,3,regulation,,,played
+M226,2025-03-07,2024-25,2,Round of 16,H,Modern Sport,2,1,W,,extra_time,,,played
+M227,2025-03-11,2024-25,1,1,H,Al Ahly,3,0,W,3,regulation,,,awarded
+M228,2025-03-15,2024-25,2,Quarter-Finals,H,Smouha,4,2,W,,regulation,,,played
+M229,2025-03-19,2024-25,4,Group A,H,El Gouna,1,1,D,,regulation,,,played
+M230,2025-03-23,2024-25,4,Group A,A,Petrojet,1,2,L,,regulation,,,played
+M231,2025-03-28,2024-25,2,Semi-Finals,H,Cleopatra FC,2,1,W,,regulation,,,played
+M232,2025-04-02,2024-25,6,Quarter-Finals 1st Leg,A,Stellenbosch FC,0,0,D,,regulation,,,played
+M233,2025-04-06,2024-25,4,Group A,H,Modern Sport,0,0,D,,regulation,,,played
+M234,2025-04-09,2024-25,6,Quarter-Finals 2nd Leg,H,Stellenbosch FC,0,1,L,,regulation,,,played
+M235,2025-04-13,2024-25,1,2,A,Harras Hodoud,2,0,W,3,regulation,,,played
+M236,2025-04-23,2024-25,4,Group A,A,Smouha,1,0,W,,regulation,,,played
+M237,2025-05-01,2024-25,1,3,A,El Masry,0,0,D,1,regulation,,,played
+M238,2025-05-05,2024-25,1,4,A,Bank El Ahly,2,2,D,1,regulation,,,played
+M239,2025-05-09,2024-25,1,5,A,Cleopatra FC,2,2,D,1,regulation,,,played
+M240,2025-05-13,2024-25,1,6,H,Pyramids FC,0,1,L,0,regulation,,,played
+M241,2025-05-24,2024-25,1,8,A,Petrojet,3,1,W,3,regulation,,,played
+M242,2025-05-31,2024-25,1,9,H,Pharco FC,2,0,W,3,regulation,,,played
+M243,2025-06-05,2024-25,2,Final,H,Pyramids FC,1,1,D,,penalties,8,7,played
+M244,2025-08-08,2025-26,1,1,A,Cleopatra FC,2,0,W,3,regulation,,,played
+M245,2025-08-16,2025-26,1,2,H,El Mokawloon,0,0,D,1,regulation,,,played
+M246,2025-08-21,2025-26,1,3,A,Modern Sport,2,1,W,3,regulation,,,played
+M247,2025-08-26,2025-26,1,4,H,Pharco FC,1,0,W,3,regulation,,,played
+M248,2025-08-31,2025-26,1,5,A,Wadi Degla,1,2,L,0,regulation,,,played
+M249,2025-09-13,2025-26,1,6,H,El Masry,3,0,W,3,regulation,,,played
+M250,2025-09-18,2025-26,1,7,A,Ismaily,2,0,W,3,regulation,,,played
+M251,2025-09-23,2025-26,1,8,H,El Gouna,1,1,D,1,regulation,,,played
+M252,2025-09-29,2025-26,1,9,A,Al Ahly,1,2,L,0,regulation,,,played
+M253,2025-10-04,2025-26,1,10,H,El Mahalla,1,1,D,1,regulation,,,played
+M254,2025-10-18,2025-26,6,Second Round 1st leg,A,Dekedaha FC,6,0,W,,regulation,,,played
+M255,2025-10-24,2025-26,6,Second Round 2nd leg,H,Dekedaha FC,1,0,W,,regulation,,,played
+M256,2025-10-30,2025-26,1,12,A,Bank El Ahly,1,1,D,1,regulation,,,played
+M257,2025-11-02,2025-26,1,13,H,Talaea El Gaish,3,1,W,3,regulation,,,played
+M258,2025-11-06,2025-26,3,Semi-Finals,H,Pyramids FC,0,0,D,,penalties,5,4,played
+M259,2025-11-09,2025-26,3,Final,A,Al Ahly,0,2,L,,regulation,,,played
+M260,2025-11-23,2025-26,6,Group D,H,ZESCO United FC,1,0,W,,regulation,,,played
+M261,2025-11-29,2025-26,6,Group D,A,Kaizer Chiefs,1,1,D,,regulation,,,played
+M262,2025-12-09,2025-26,4,Group 3,H,Kahraba,3,3,D,,regulation,,,played
+M263,2025-12-20,2025-26,4,Group 3,H,Harras Hodoud,2,1,W,,regulation,,,played
+M264,2025-12-25,2025-26,4,Group 3,H,Smouha,0,1,L,,regulation,,,played
+M265,2025-12-28,2025-26,2,Round of 32,H,Baladiya,1,0,W,,regulation,,,played
+M266,2026-01-01,2025-26,4,Group 3,A,Ittihad Alex,0,3,L,,regulation,,,played
+M267,2026-01-11,2025-26,4,Group 3,H,Zed FC,0,1,L,,regulation,,,played
+M268,2026-01-15,2025-26,4,Group 3,A,El Masry,2,0,W,,regulation,,,played
+M269,2026-01-25,2025-26,6,Group D,H,El Masry,0,0,D,,regulation,,,played
+M270,2026-01-28,2025-26,1,16,H,Petrojet,2,0,W,3,regulation,,,played
+M271,2026-02-01,2025-26,6,Group D,A,El Masry,2,1,W,,regulation,,,played
+M272,2026-02-04,2025-26,1,17,A,Kahraba,5,2,W,3,regulation,,,played
+M273,2026-02-08,2025-26,6,Group D,A,ZESCO United FC,0,1,L,,regulation,,,played
+M274,2026-02-11,2025-26,1,14,H,Smouha,1,0,W,3,regulation,,,played
+M275,2026-02-14,2025-26,6,Group D,H,Kaizer Chiefs,2,1,W,,regulation,,,played
+M276,2026-02-17,2025-26,2,Round of 16,H,Cleopatra FC,1,2,L,,regulation,,,played
+M277,2026-02-20,2025-26,1,18,H,Harras Hodoud,2,0,W,3,regulation,,,played
+M278,2026-02-24,2025-26,1,19,A,Zed FC,2,1,W,3,regulation,,,played
+M279,2026-03-01,2025-26,1,20,A,Pyramids FC,1,0,W,3,regulation,,,played
+M280,2026-03-06,2025-26,1,21,H,Ittihad Alex,1,0,W,3,regulation,,,played
+M281,2026-03-11,2025-26,1,15,A,Enppi SC,0,1,L,0,regulation,,,played
+M282,2026-03-14,2025-26,6,Quarter-Finals 1st Leg,A,AS Otôho,1,1,D,,regulation,,,played
+M283,2026-03-22,2025-26,6,Quarter-Finals 2nd Leg,H,AS Otôho,2,1,W,,regulation,,,played
+M284,2026-04-05,2025-26,1,1,A,El Masry,4,1,W,3,regulation,,,played
+M285,2026-04-10,2025-26,6,Semi-Finals 1st Leg,A,CR Belouizdad,1,0,W,,regulation,,,played
+M286,2026-04-17,2025-26,6,Semi-Finals 2nd Leg,H,CR Belouizdad,0,0,D,,regulation,,,played
+M287,2026-04-23,2025-26,1,3,H,Pyramids FC,1,0,W,3,regulation,,,played
+M288,2026-04-27,2025-26,1,4,H,Enppi SC,0,0,D,1,regulation,,,played
+M289,2026-05-01,2025-26,1,5,H,Al Ahly,0,3,L,0,regulation,,,played
+M290,2026-05-05,2025-26,1,6,A,Smouha,1,0,W,3,regulation,,,played
+M291,2026-05-09,2025-26,6,Final 1st Leg,A,USM Alger,0,1,L,,regulation,,,played
+M292,2026-05-16,2025-26,6,Final 2nd Leg,H,USM Alger,1,0,W,,penalties,7,8,played
+M293,2026-05-20,2025-26,1,7,H,Cleopatra FC,1,0,W,3,regulation,,,played

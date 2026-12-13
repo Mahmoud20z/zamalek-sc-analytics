@@ -1,0 +1,45 @@
+table dim_season
+	lineageTag: f7dd2b69-109d-57ed-bdf7-f91ab320b063
+
+	column season_id
+		dataType: string
+		lineageTag: df18e8ae-3815-5779-b553-bd3148134db7
+		summarizeBy: none
+		sourceColumn: season_id
+		sortByColumn: start_date
+
+	column label
+		dataType: string
+		lineageTag: 133141ee-1a70-5505-a76a-bb8b7791ce27
+		summarizeBy: none
+		sourceColumn: label
+
+	column start_date
+		dataType: dateTime
+		lineageTag: d81b9a55-3a35-5b08-afd9-f523e13e35bc
+		summarizeBy: none
+		sourceColumn: start_date
+
+	column end_date
+		dataType: dateTime
+		lineageTag: 11e35ce5-0bac-570e-86cc-ed5ecd8adf98
+		summarizeBy: none
+		sourceColumn: end_date
+
+	partition dim_season = m
+		mode: import
+		source =
+				let
+					Source = #table(
+						type table [season_id = text, label = text, start_date = date, end_date = date],
+						{
+							{"2020-21", "2020-21", #date(2020, 8, 1), #date(2021, 7, 31)},
+							{"2021-22", "2021-22", #date(2021, 8, 1), #date(2022, 7, 31)},
+							{"2022-23", "2022-23", #date(2022, 8, 1), #date(2023, 7, 31)},
+							{"2023-24", "2023-24", #date(2023, 8, 1), #date(2024, 7, 31)},
+							{"2024-25", "2024-25", #date(2024, 8, 1), #date(2025, 7, 31)},
+							{"2025-26", "2025-26", #date(2025, 8, 1), #date(2026, 7, 31)}
+						}
+					)
+				in
+					Source

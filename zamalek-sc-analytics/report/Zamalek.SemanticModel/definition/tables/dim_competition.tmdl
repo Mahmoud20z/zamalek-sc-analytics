@@ -1,0 +1,52 @@
+table dim_competition
+	lineageTag: e1c53a18-ee80-59f3-8048-a8b60206b39b
+
+	column competition_id
+		dataType: int64
+		lineageTag: 3989b813-7947-5357-bde9-c69ff1d07836
+		summarizeBy: none
+		sourceColumn: competition_id
+
+	column competition_name
+		dataType: string
+		lineageTag: 09166325-4b2e-526c-a871-43ad47fc10a0
+		summarizeBy: none
+		sourceColumn: competition_name
+		sortByColumn: competition_id
+
+	column short_code
+		dataType: string
+		lineageTag: dfddac5f-e1d3-54eb-b821-9e2f308c538c
+		summarizeBy: none
+		sourceColumn: short_code
+
+	column competition_type
+		dataType: string
+		lineageTag: 2dd36be9-1d61-5535-9b48-14e7518432b2
+		summarizeBy: none
+		sourceColumn: competition_type
+
+	column governing_body
+		dataType: string
+		lineageTag: d249b54c-87fd-5494-a478-0136dfed733f
+		summarizeBy: none
+		sourceColumn: governing_body
+
+	partition dim_competition = m
+		mode: import
+		source =
+				let
+					Source = #table(
+						type table [competition_id = Int64.Type, competition_name = text, short_code = text, competition_type = text, governing_body = text],
+						{
+							{1, "Egyptian Premier League", "EPL", "Domestic league", "CAF/Egypt"},
+							{2, "Egypt Cup", "EGYCUP", "Domestic cup", "Egypt"},
+							{3, "Egyptian Super Cup", "EGYSC", "Domestic super cup", "Egypt"},
+							{4, "Egyptian League Cup", "EGYLC", "Domestic cup (league cup)", "Egypt"},
+							{5, "CAF Champions League", "CAFCL", "Continental", "CAF"},
+							{6, "CAF Confederation Cup", "CAFCC", "Continental", "CAF"},
+							{7, "CAF Super Cup", "CAFSC", "Continental super cup", "CAF"}
+						}
+					)
+				in
+					Source

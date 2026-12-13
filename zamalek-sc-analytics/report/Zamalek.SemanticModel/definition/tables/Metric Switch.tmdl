@@ -1,0 +1,31 @@
+table 'Metric Switch'
+	lineageTag: c9e4a6d9-cf5c-45aa-a370-e037994f7d6c
+
+	column Metric
+		dataType: string
+		lineageTag: 6481f83a-f220-4701-9078-53c112249c7f
+		summarizeBy: none
+		sourceColumn: Metric
+		sortByColumn: MetricOrder
+
+	column MetricOrder
+		dataType: int64
+		isHidden
+		lineageTag: 18f774b9-aff6-472a-a882-fa5ba043a97e
+		summarizeBy: none
+		sourceColumn: MetricOrder
+
+	partition 'Metric Switch' = m
+		mode: import
+		source =
+				let
+					Source = #table(
+						type table [Metric = text, MetricOrder = Int64.Type],
+						{
+							{"Goals", 1},
+							{"Assists", 2},
+							{"Minutes", 3}
+						}
+					)
+				in
+					Source

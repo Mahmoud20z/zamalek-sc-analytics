@@ -1,0 +1,35 @@
+relationship rel_matches_date
+	fromColumn: fact_matches.date_key
+	toColumn: dim_date.date_key
+
+relationship rel_matches_season
+	fromColumn: fact_matches.season_id
+	toColumn: dim_season.season_id
+
+relationship rel_matches_competition
+	fromColumn: fact_matches.competition_id
+	toColumn: dim_competition.competition_id
+
+relationship rel_player_season_player
+	fromColumn: fact_player_season.player_id
+	toColumn: dim_player.player_id
+
+relationship rel_player_season_season
+	fromColumn: fact_player_season.season_id
+	toColumn: dim_season.season_id
+
+relationship rel_player_season_competition
+	fromColumn: fact_player_season.competition_id
+	toColumn: dim_competition.competition_id
+
+relationship rel_team_season_season
+	fromColumn: fact_team_season.season_id
+	toColumn: dim_season.season_id
+
+relationship rel_team_season_competition
+	fromColumn: fact_team_season.competition_id
+	toColumn: dim_competition.competition_id
+
+relationship rel_player_photo_player
+	fromColumn: dim_player_photo.player_id
+	toColumn: dim_player.player_id

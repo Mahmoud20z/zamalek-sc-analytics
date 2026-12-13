@@ -1,0 +1,61 @@
+table dim_player_photo
+	lineageTag: 807298cd-91e0-4dca-ab30-79874dc84f59
+
+	column player_id
+		dataType: string
+		lineageTag: 7bf9da5c-00e8-434c-a68b-394c61971d28
+		summarizeBy: none
+		sourceColumn: player_id
+
+	column photo_url
+		dataType: string
+		dataCategory: ImageUrl
+		lineageTag: a5d5f91b-0aa3-44f1-a70a-9207f42319ec
+		summarizeBy: none
+		sourceColumn: photo_url
+
+	column photo_source
+		dataType: string
+		lineageTag: ce77bdfd-b061-4cd0-aed8-02c4c361e922
+		summarizeBy: none
+		sourceColumn: photo_source
+
+	partition dim_player_photo = m
+		mode: import
+		source =
+				let
+					Source = #table(
+						type table [player_id = text, photo_url = text, photo_source = text],
+						{
+							{"1032460", "https://img.a.transfermarkt.technology/portrait/big/1032460-1776076324.jpeg?lm=4711", "Transfermarkt"},
+							{"1032462", "https://img.a.transfermarkt.technology/portrait/big/1032462-1776078023.jpeg?lm=4711", "Transfermarkt"},
+							{"1036410", "https://img.a.transfermarkt.technology/portrait/big/1036410-1697737348.jpg?lm=4711", "Transfermarkt"},
+							{"1036411", "https://img.a.transfermarkt.technology/portrait/big/1036411-1770917172.png?lm=4711", "Transfermarkt"},
+							{"104951", "https://img.a.transfermarkt.technology/portrait/big/104951-1770919640.png?lm=4711", "Transfermarkt"},
+							{"105140", "https://img.a.transfermarkt.technology/portrait/big/105140-1497273782.jpg?lm=4711", "Transfermarkt"},
+							{"1083965", "https://img.a.transfermarkt.technology/portrait/big/1083965-1770919491.png?lm=4711", "Transfermarkt"},
+							{"111538", "https://img.a.transfermarkt.technology/portrait/big/111538-1643965401.jpg?lm=4711", "Transfermarkt"},
+							{"1238125", "https://img.a.transfermarkt.technology/portrait/big/1238125-1770920607.png?lm=4711", "Transfermarkt"},
+							{"1277732", "https://img.a.transfermarkt.technology/portrait/big/1277732-1770918326.png?lm=4711", "Transfermarkt"},
+							{"1289096", "https://img.a.transfermarkt.technology/portrait/big/1289096-1770922084.png?lm=4711", "Transfermarkt"},
+							{"144340", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Zen-Baz16_%287%29.jpg/330px-Zen-Baz16_%287%29.jpg", "Wikipedia"},
+							{"149530", "https://img.a.transfermarkt.technology/portrait/big/149530-1687959024.JPG?lm=4711", "Transfermarkt"},
+							{"169399", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Remise_de_touche_%28cropped%29.jpg/330px-Remise_de_touche_%28cropped%29.jpg", "Wikipedia"},
+							{"187635", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D9%84%D8%A7%D8%A1.jpg/330px-%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D9%84%D8%A7%D8%A1.jpg", "Wikipedia"},
+							{"28463", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Shikabala_%282021%29.jpg/330px-Shikabala_%282021%29.jpg", "Wikipedia"},
+							{"320722", "https://img.a.transfermarkt.technology/portrait/big/320722-1780899553.jpg?lm=4711", "Transfermarkt"},
+							{"355593", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Nasser_Maher_2020.png/330px-Nasser_Maher_2020.png", "Wikipedia"},
+							{"361925", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bencharki.jpg/330px-Bencharki.jpg", "Wikipedia"},
+							{"365354", "https://upload.wikimedia.org/wikipedia/commons/1/16/Mohamed_Ounajem.jpg", "Wikipedia"},
+							{"465966", "https://upload.wikimedia.org/wikipedia/commons/1/1f/Elfotouh.jpg", "Wikipedia"},
+							{"582544", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Yaer_Hamed_playing_for_Al_Qadsia_in_2023.png/330px-Yaer_Hamed_playing_for_Al_Qadsia_in_2023.png", "Wikipedia"},
+							{"604008", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Emam_Ashour_Argentina_v_Egypt_7_July_2026-099.jpg/330px-Emam_Ashour_Argentina_v_Egypt_7_July_2026-099.jpg", "Wikipedia"},
+							{"66362", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Abdallah_Said.jpg/330px-Abdallah_Said.jpg", "Wikipedia"},
+							{"731666", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mohamed_Shehata.jpg/330px-Mohamed_Shehata.jpg", "Wikipedia"},
+							{"737524", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hossam_Abdelmaguid_Argentina_v_Egypt_7_July_2026-006.jpg/330px-Hossam_Abdelmaguid_Argentina_v_Egypt_7_July_2026-006.jpg", "Wikipedia"},
+							{"789003", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Egypt_vs._Morocco_2024_Summer_Olympics_men%27s_association_football_02_%28cropped1%29.jpg/330px-Egypt_vs._Morocco_2024_Summer_Olympics_men%27s_association_football_02_%28cropped1%29.jpg", "Wikipedia"},
+							{"973461", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Travis_Mutyaba.jpg/330px-Travis_Mutyaba.jpg", "Wikipedia"}
+						}
+					)
+				in
+					Source
